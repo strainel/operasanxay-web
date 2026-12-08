@@ -30,6 +30,9 @@
           <h5>En savoir plus</h5>
           <h6><a class="h6" href="{{ . }}">Fiche wiki</a> <img src="/images/link-external-small-ltr-progressive.svg" width=15px style="vertical-align:top" alt="lien externe"></h6>
           {{ end }}
+          {{ with .Params.boost }}
+          <h6><i>{{ . }}</i></h6>
+          {{ end }}
         </div>
       </div>
     </div>

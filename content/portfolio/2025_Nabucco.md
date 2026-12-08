@@ -8,7 +8,6 @@ author: "Giuseppe Verdi"
 eventdate: "9, 11 et 13 août 2025 à 21h30"
 category: ["opera","verdi"]
 wikiLink: https://fr.wikipedia.org/wiki/Nabucco
-eventdate: 9, 11 et 13 août 2025 à 21h30
 source: Opéra en 4 actes de Giuseppe Verdi, livret de Temistocle Solera d’après le drame Nabuchodonosor d’Auguste Anicet-Bourgeois
 created: Création le 9 mars 1842 à la Scala de Milan
 flyer: 
