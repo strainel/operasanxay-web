@@ -12,15 +12,15 @@ Le site www.operasanxay.fr est la propriété exclusive de l'association des Soi
 
 #### Association
 
-Soirées Lyriques de Sanxay
-4, route de Poitiers 86600 Sanxay
-Tél. : 05 49 44 95 38
-Fax : 05 49 03 28 45
+Soirées Lyriques de Sanxay<br/>
+4, route de Poitiers 86600 Sanxay<br/>
+Tél. : 05 49 44 95 38<br/>
+Fax : 05 49 03 28 45<br/>
 Courriel : production@operasanxay.fr / communication@operasanxay.fr
 
-Association loi 1901
-Numéro licence entrepreneur : 2-142-587–3-142-588
-Siret : 429 730 450 00021
+Association loi 1901<br/>
+Numéro licence entrepreneur : 2-142-587–3-142-588<br/>
+Siret : 429 730 450 00021<br/>
 Code NAF : 9001Z
 
 #### Conception graphique, ergonomie et développement

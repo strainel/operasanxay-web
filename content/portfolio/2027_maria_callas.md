@@ -30,6 +30,6 @@ flyer:
 <br/>
 Les personnes qui ont déjà acheté un billet pour La Traviata - édition 2027 - bénéficient d'une réduction pour ce récital.
 
-Pour la navette, les places sont à réserver sur [notre plateforme](https://my.weezevent.com/hommage-a-maria-callas-pmrnavette-aout-2027).
-<br/>
+Pour la navette, les places sont à réserver par téléphone au ☎️ 05 49 44 95 38. Elle sera mise en place en fonction du nombre de demandes.
+<br/><br/>
 Une fois votre place réservée, le paiement se fera directement auprès du chauffeur ou sur une borne en gare. Les informations relatives au départ vous seront communiquées par mail la veille du récital. 
